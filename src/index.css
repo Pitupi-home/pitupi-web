@@ -52,3 +52,24 @@ body {
 #root {
   min-height: 100vh;
 }
+
+.hero-token-circle {
+  /* Mobile styling (default) */
+  width: calc(var(--size) * 0.45);
+  height: calc(var(--size) * 0.45);
+  opacity: 0.65;
+  left: var(--left, auto);
+  right: var(--right, auto);
+  transition: all 0.3s ease-in-out;
+}
+
+@media (min-width: 768px) {
+  .hero-token-circle {
+    width: var(--size);
+    height: var(--size);
+    opacity: 1;
+    left: var(--md-left, auto);
+    right: var(--md-right, auto);
+  }
+}
+
