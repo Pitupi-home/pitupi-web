@@ -3,9 +3,9 @@ import { Link } from "react-router-dom";
 import { Menu, X, MessageCircle } from "lucide-react";
 
 const NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "Features", href: "/#features" },
+  { label: "Home", href: "/#" },
   { label: "How It Works", href: "/#how-it-works" },
+  { label: "Features", href: "/#features" },
   { label: "Ambassadors", href: "/ambassadors" },
   { label: "FAQ", href: "/#faq" },
 ];
@@ -24,23 +24,13 @@ export function Navbar() {
         {/* Desktop Links */}
         <div className="hidden lg:flex items-center gap-8">
           {NAV_LINKS.map((link) => (
-            link.href.startsWith("/#") ? (
-              <a
-                key={link.label}
-                href={link.href}
-                className="text-[#111111] text-base font-medium hover:text-pitupu-purple-500 transition-colors"
-              >
-                {link.label}
-              </a>
-            ) : (
-              <Link
-                key={link.label}
-                to={link.href}
-                className="text-[#111111] text-base font-medium hover:text-pitupu-purple-500 transition-colors"
-              >
-                {link.label}
-              </Link>
-            )
+            <Link
+              key={link.label}
+              to={link.href}
+              className="text-[#111111] text-base font-medium hover:text-pitupu-purple-500 transition-colors"
+            >
+              {link.label}
+            </Link>
           ))}
 
           <a
@@ -66,25 +56,14 @@ export function Navbar() {
       {mobileOpen && (
         <div className="lg:hidden bg-[#F5F5F5] border-t border-gray-200 px-6 pb-6 flex flex-col gap-4">
           {NAV_LINKS.map((link) => (
-            link.href.startsWith("/#") ? (
-              <a
-                key={link.label}
-                href={link.href}
-                className="text-[#111111] text-base font-medium py-2"
-                onClick={() => setMobileOpen(false)}
-              >
-                {link.label}
-              </a>
-            ) : (
-              <Link
-                key={link.label}
-                to={link.href}
-                className="text-[#111111] text-base font-medium py-2"
-                onClick={() => setMobileOpen(false)}
-              >
-                {link.label}
-              </Link>
-            )
+            <Link
+              key={link.label}
+              to={link.href}
+              className="text-[#111111] text-base font-medium py-2"
+              onClick={() => setMobileOpen(false)}
+            >
+              {link.label}
+            </Link>
           ))}
           <a
             href="#"
