@@ -131,8 +131,8 @@ export function Footer() {
         {/* Bottom divider + copyright */}
         <div className="border-t border-violet-500/20 mt-8 pt-8">
           <p className="text-lg font-medium text-violet-500 text-center">
-            © 2026 PituPi. All rights reserved. Built for Africa, secured for
-            you.
+            © 2026 Pitupi Technologies. All rights reserved. Built for Africa,
+            secured for you.
           </p>
         </div>
       </div>
