@@ -8,6 +8,7 @@ import { Home } from './pages/Home';
 import { Ambassador } from './pages/Ambassador';
 import { PrivacyPolicy } from './pages/PrivacyPolicy';
 import { Terms } from './pages/Terms';
+import { RegulatoryCompliance } from './pages/RegulatoryCompliance';
 
 const loadFeatures = () => import('framer-motion').then((mod) => mod.domAnimation);
 
@@ -25,6 +26,7 @@ function App() {
                 <Route path="/ambassadors" element={<Ambassador />} />
                 <Route path="/privacy" element={<PrivacyPolicy />} />
                 <Route path="/terms" element={<Terms />} />
+                <Route path="/regulatory-compliance" element={<RegulatoryCompliance />} />
               </Routes>
             </div>
             <Footer />

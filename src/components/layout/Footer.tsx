@@ -71,6 +71,12 @@ export function Footer() {
                 >
                   Terms & Conditions
                 </Link>
+                <Link
+                  to="/regulatory-compliance"
+                  className="text-sm text-violet-500 hover:text-violet-800 transition-colors py-0.5"
+                >
+                  Regulatory & Compliance
+                </Link>
               </div>
             </div>
 
